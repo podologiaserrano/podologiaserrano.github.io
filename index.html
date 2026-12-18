@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Celia Serrano · Podóloga</title>
+<meta name="claude:search" content="Web de una consulta de podología: inicio, servicios, sobre mí, opiniones, centros donde atiende y contacto. Diseño limpio en azul y verde menta con el logotipo de un pie formando las iniciales CS. Página de presentación de una clínica podológica especializada en biomecánica y pie diabético.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Delius&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0f1c24);--soft:light-dark(#eaf6f1,#13282f);--ink:light-dark(#22303a,#e6eef2);--mute:light-dark(#55626b,#a9b8c0);
+--blue:#2479ae;--blueD:light-dark(#1b5f8a,#7fc0e6);--mint:#62bda0;--mintD:light-dark(#2f8a6d,#8fd9c0);--card:light-dark(#ffffff,#182a33);--line:light-dark(#d8e6ea,#26404b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+h1,h2,h3{font-family:Delius,"Comic Neue",cursive;font-weight:400;line-height:1.1;margin:0 0 .5em}
+h1{font-size:clamp(36px,5.4vw,56px);color:var(--blueD)}
+h2{font-size:clamp(30px,4vw,44px);color:var(--blueD)}
+h3{font-size:22px}
+p{margin:0 0 1em}
+a{color:var(--blueD)}
+.wrap{max-width:1240px;margin:auto;padding-inline:clamp(16px,4vw,40px)}
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:24px Delius,cursive;color:var(--blueD)}
+.brand img{width:44px;height:auto}
+.brand span{color:var(--mintD)}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav a{text-decoration:none;color:var(--ink);font-weight:600;padding:10px 12px;border-radius:999px}
+nav a:hover,nav a:focus-visible{background:var(--soft)}
+nav a.cta{background:var(--blue);color:#fff}
+@media(max-width:700px){nav a:not(.cta){display:none}}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:999px;font-weight:800;text-decoration:none;border:0;cursor:pointer;font-size:16px;font-family:inherit}
+.btn.p{background:var(--blue);color:#fff}.btn.p:hover{background:#1b5f8a}
+.btn.s{background:transparent;color:var(--blueD);box-shadow:inset 0 0 0 2px var(--blue)}
+:focus-visible{outline:3px solid var(--mint);outline-offset:2px}
+
+.hero{background:var(--soft);position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:center;padding-block:clamp(48px,8vw,96px)}
+.hero .lead{font-size:clamp(18px,2vw,21px);color:var(--mute);max-width:34em}
+.hero .row{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px;padding:0;list-style:none}
+.tags li{background:var(--card);color:var(--mintD);font-weight:800;font-size:14px;padding:6px 14px;border-radius:999px}
+.art{position:relative;aspect-ratio:1;display:grid;place-items:center}
+.art::before{content:"";position:absolute;inset:4%;border-radius:50%;background:var(--card);box-shadow:0 30px 80px -30px rgba(36,121,174,.35)}
+.art img{position:relative;width:72%;height:auto}
+@media(max-width:800px){.hero .wrap{grid-template-columns:1fr}.art{max-width:340px;margin:auto;order:-1}}
+
+section{padding-block:clamp(56px,8vw,96px)}
+.intro{max-width:40em;color:var(--mute);font-size:18px;margin-bottom:36px}
+#servicios{background:var(--blue);color:#fff}
+#servicios h2{color:#fff}
+#servicios .intro{color:#dbeaf3}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px}
+.svc{background:#fff;color:#22303a;border-radius:20px;padding:28px}
+.svc h3{color:#1b5f8a}
+.svc p{color:#55626b;margin:0}
+.svc .ic{width:52px;height:52px;border-radius:16px;background:#eaf6f1;display:grid;place-items:center;margin-bottom:16px}
+.svc .ic svg{width:30px;height:30px;stroke:#2f8a6d;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.svc.big{grid-column:span 2;background:#62bda0;color:#fff}
+.svc.big h3{color:#fff;font-size:28px}.svc.big p{color:#f2fbf8;font-size:18px}
+.svc.big .ic{background:rgba(255,255,255,.25)}.svc.big .ic svg{stroke:#fff}
+@media(max-width:700px){.svc.big{grid-column:auto}}
+
+#sobre .wrap{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:clamp(32px,6vw,72px);align-items:center}
+.foto{aspect-ratio:4/5;border-radius:28px;background:var(--soft);display:grid;place-items:center;text-align:center;color:var(--mute);padding:24px;position:relative;overflow:hidden}
+.foto{padding:0;place-items:end center;background:linear-gradient(180deg,var(--soft) 0 50%,var(--blue) 50%)}
+.foto img{width:92%;height:auto;max-height:100%;object-fit:cover;object-position:top;align-self:end;aspect-ratio:3/4}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:16px;margin-top:28px}
+.facts div{border-top:3px solid var(--mint);padding-top:12px}
+.facts b{display:block;font:22px Delius,cursive;color:var(--blueD)}
+.facts span{color:var(--mute);font-size:15px}
+@media(max-width:800px){#sobre .wrap{grid-template-columns:1fr}.foto{max-width:260px;margin-inline:auto}}
+
+#pasos{background:var(--soft)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:20px;counter-reset:s;list-style:none;padding:0;margin:0}
+.steps li{background:var(--card);border-radius:20px;padding:24px;counter-increment:s}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--mint);color:#fff;font:20px Delius,cursive;margin-bottom:12px}
+.steps b{display:block;font-size:18px;margin-bottom:4px}
+.steps span{color:var(--mute);font-size:16px}
+
+#contacto .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,72px)}
+@media(max-width:800px){#contacto .wrap{grid-template-columns:1fr}}
+.dl{display:grid;gap:18px;margin:0}
+.dl div{display:grid;grid-template-columns:120px 1fr;gap:12px;border-bottom:1px solid var(--line);padding-bottom:14px}
+.dl dt{font-weight:800;color:var(--mintD)}.dl dd{margin:0}
+.note{font-size:14px;color:var(--mute);margin-top:16px}
+form{background:var(--soft);border-radius:24px;padding:clamp(20px,4vw,36px);display:grid;gap:16px}
+label{display:grid;gap:6px;font-weight:600;font-size:15px}
+input,select,textarea{font:16px "Nunito Sans",sans-serif;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);min-height:48px}
+textarea{min-height:110px;resize:vertical}
+#ok{display:none;background:var(--mint);color:#fff;border-radius:12px;padding:12px 16px;font-weight:600}
+
+.rv-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:32px}
+.score{display:flex;align-items:center;gap:16px;background:var(--soft);border-radius:20px;padding:16px 24px}
+.score b{font:56px/1 Delius,cursive;color:var(--blueD)}
+.score span{display:block;color:var(--mute);font-size:15px}
+.stars{color:#f4b400!important;font-size:22px!important;letter-spacing:2px}
+.rv{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;display:grid;gap:10px}
+.rv q{color:var(--mute);font-style:italic}
+.rv small{color:var(--mute)}
+#consultas{background:var(--soft)}
+.loc{background:var(--card);border-radius:20px;padding:24px;border-top:6px solid var(--mint)}
+.loc:nth-child(even){border-top-color:var(--blue)}
+.loc h3{color:var(--blueD)}
+.loc p{margin:0 0 6px;color:var(--mute)}
+.loc b{color:var(--ink)}
+footer{background:#1b5f8a;color:#dbeaf3;padding-block:36px;font-size:15px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+footer b{font:22px Delius,cursive;color:#fff;font-weight:400}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="#inicio"><img src="simbolo.png" alt="">Celia <span>Serrano</span></a>
+  <nav><a href="#servicios">Servicios</a><a href="#sobre">Sobre mí</a><a href="#opiniones">Opiniones</a><a href="#consultas">Centros</a><a href="#contacto">Contacto</a><a class="cta" href="#contacto">Pedir cita</a></nav>
+</div></header>
+
+<main>
+<div class="hero" id="inicio"><div class="wrap">
+  <div>
+    <ul class="tags"><li>Biomecánica</li><li>Pie diabético</li><li>Plantillas a medida</li></ul>
+    <h1>Pies sanos para caminar sin dolor</h1>
+    <p class="lead">Soy Celia Serrano, podóloga especialista en biomecánica y pie diabético. Estudio cómo pisas, trato la causa del dolor y cuido tus pies en cada etapa de la vida.</p>
+    <div class="row"><a class="btn p" href="#contacto">Pedir cita</a><a class="btn s" href="tel:+34689690176">Llamar: 689 69 01 76</a></div>
+  </div>
+  <div class="art"><img src="simbolo.png" alt="Logotipo de Celia Serrano: una huella de pie que forma las letras CS"></div>
+</div></div>
+
+<section id="servicios"><div class="wrap">
+  <h2>Servicios</h2>
+  <p class="intro">Atención podológica completa, con especial dedicación al estudio de la pisada y al cuidado del pie diabético.</p>
+  <div class="grid" id="svc"></div>
+</div></section>
+
+<section id="sobre"><div class="wrap">
+  <div class="foto"><img src="celia.webp" alt="Celia Serrano, podóloga, con uniforme de consulta"></div>
+  <div>
+    <h2>Sobre mí</h2>
+    <p>Me formé como podóloga y me especialicé en biomecánica y pie diabético porque creo que muchos dolores de pies, rodillas o espalda empiezan en cómo apoyamos el pie.</p>
+    <p>En consulta dedico el tiempo necesario a escucharte, explorar y explicarte lo que ocurre. Mi objetivo es que salgas sabiendo qué te pasa y qué vamos a hacer, con un tratamiento adaptado a ti.</p>
+    <p class="note">Texto de ejemplo: falta completar con la formación, colegiado y trayectoria reales de Celia.</p>
+    <div class="facts">
+      <div><b>Estudio de la pisada</b><span>Análisis estático y dinámico</span></div>
+      <div><b>Pie diabético</b><span>Prevención y seguimiento</span></div>
+      <div><b>Trato cercano</b><span>Para todas las edades</span></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="pasos"><div class="wrap">
+  <h2>Cómo es tu primera visita</h2>
+  <ol class="steps">
+    <li><b>Te escucho</b><span>Hablamos de tus molestias, tu actividad y tu historial.</span></li>
+    <li><b>Exploración</b><span>Reviso tus pies y, si hace falta, analizo tu pisada.</span></li>
+    <li><b>Diagnóstico claro</b><span>Te explico qué ocurre y las opciones de tratamiento.</span></li>
+    <li><b>Plan y seguimiento</b><span>Empezamos el tratamiento y revisamos cómo evolucionas.</span></li>
+  </ol>
+</div></section>
+
+<section id="opiniones"><div class="wrap">
+  <div class="rv-head">
+    <div><h2>Lo que dicen mis pacientes</h2><p class="intro" style="margin:0">Opiniones reales de pacientes en Google.</p></div>
+    <div class="score"><b>5,0</b><div><span class="stars">★★★★★</span><span>30 reseñas en Google</span></div></div>
+  </div>
+  <div class="grid" id="rv"></div>
+    <p class="row" style="display:flex;gap:12px;flex-wrap:wrap;margin-top:28px"><a class="btn p" href="https://www.google.com/maps?cid=7571517054805189771" rel="noopener">Ver todas las reseñas</a><a class="btn s" href="https://g.page/r/CYukeU6lbhNpEAE/review" rel="noopener">Escribir una reseña</a></p>
+</div></section>
+
+<section id="consultas"><div class="wrap">
+  <h2>Dónde atiendo</h2>
+  <p class="intro">Paso consulta en varios centros. Elige el que te quede más cerca.</p>
+  <div class="grid" id="loc"></div>
+  <p class="score" style="display:block;margin-top:24px"><b style="font-size:24px">Horario de consulta</b><span style="font-size:17px;color:var(--ink)">Martes, miércoles y jueves · 9:30–13:30 y 16:00–19:30</span><span>Al pedir cita te indico en qué centro atiendo ese día.</span></p>
+</div></section>
+
+<section id="contacto"><div class="wrap">
+  <div>
+    <h2>Contacto y citas</h2>
+    <p class="intro" style="margin-bottom:24px">Llama, escribe por WhatsApp o déjame tus datos y te contacto para darte cita en el centro que prefieras.</p>
+    <dl class="dl">
+      <div><dt>Teléfono</dt><dd><a href="tel:+34689690176">689 69 01 76</a></dd></div>
+      <div><dt>Horario</dt><dd>Martes, miércoles y jueves, 9:30–13:30 y 16:00–19:30</dd></div>
+      <div><dt>WhatsApp</dt><dd><a href="https://wa.me/34689690176" rel="noopener">689 69 01 76</a></dd></div>
+      <div><dt>Email</dt><dd><a href="mailto:serranocansadocelia@gmail.com">serranocansadocelia@gmail.com</a></dd></div>
+    </dl>
+      </div>
+  <form id="f">
+    <label>Nombre<input id="nombre" required autocomplete="name"></label>
+    <label>Teléfono<input id="tel" type="tel" required autocomplete="tel"></label>
+    <label>Centro<select id="centro"></select></label>
+    <label>Motivo de consulta
+      <select id="motivo"><option>Estudio de la pisada</option><option>Pie diabético</option><option>Quiropodia</option><option>Uñas o durezas</option><option>Otro</option></select>
+    </label>
+    <label>Mensaje (opcional)<textarea id="msg"></textarea></label>
+    <button class="btn p" type="submit">Solicitar cita</button>
+    <div id="ok">Formulario de muestra: aún no está conectado para enviar solicitudes.</div>
+  </form>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <b>Celia Serrano</b>
+  <span>Podóloga especialista en biomecánica y pie diabético</span>
+</div></footer>
+
+<script>
+{
+const I={
+ pisada:'<path d="M8 3c-2 0-3 2-3 5s1 5 1 8 1 5 3 5 3-2 3-5-1-4 0-7 0-6-4-6z"/><path d="M15 4h2M15 8h4M15 12h3"/>',
+ plant:'<path d="M5 18c0-6 3-13 8-13s6 4 6 7-3 8-8 8-6-1-6-2z"/><path d="M9 14c2 0 4-2 5-5"/>',
+ diab:'<path d="M12 3s6 7 6 11a6 6 0 0 1-12 0c0-4 6-11 6-11z"/><path d="M12 11v5M9.5 13.5h5"/>',
+ quiro:'<path d="M4 20 15 9"/><path d="M15 9l4-4 1 1-4 4"/><circle cx="7" cy="7" r="3"/>',
+ una:'<path d="M7 21V9a5 5 0 0 1 10 0v12"/><path d="M9 9a3 3 0 0 1 6 0v3H9z"/>',
+ ninos:'<circle cx="12" cy="6" r="3"/><path d="M8 21v-6l-2-3 4-2h4l4 2-2 3v6"/>'
+};
+const S=[
+ {i:'pisada',big:1,t:'Estudio biomecánico de la pisada',d:'Analizo cómo apoyas y te mueves al caminar o correr para encontrar el origen de dolores en pies, rodillas, cadera o espalda.'},
+ {i:'plant',t:'Plantillas personalizadas',d:'Diseñadas a partir de tu estudio de la pisada, para tu calzado y tu actividad diaria o deportiva.'},
+ {i:'diab',big:1,t:'Pie diabético',d:'Revisiones periódicas, prevención de úlceras y cuidado especializado para personas con diabetes.'},
+ {i:'quiro',t:'Quiropodia',d:'Tratamiento de durezas, callos y helomas para que vuelvas a caminar cómodo.'},
+ {i:'una',t:'Uñas',d:'Uñas encarnadas, engrosadas u hongos, con tratamiento conservador o cirugía ungueal.'},
+ {i:'ninos',t:'Podología infantil',d:'Revisión del pie y de la marcha en niños para detectar a tiempo cualquier alteración.'}
+];
+document.getElementById('svc').innerHTML=S.map(s=>`<article class="svc${s.big?' big':''}"><div class="ic"><svg viewBox="0 0 24 24">${I[s.i]}</svg></div><h3>${s.t}</h3><p>${s.d}</p></article>`).join('');
+const R=[
+ {n:'Daniela T.',t:'Celia es una profesional seria con un trato amable y sereno. Se explica perfectamente. Muy buena experiencia en la clínica. Recomendable.'},
+ {n:'Inmaculada R.',t:'Acudí a Celia por dolor debajo de mi uña y aunque casi no podía ni caminar, me solucionó el problema sin dolor y con mucha delicadeza. La recomiendo 100%, sin duda volveré.'},
+ {n:'Borja M.',t:'Celia es encantadora y muy profesional. Me sentí súper cómodo y salí encantado con el resultado del problema que tenía con la uña. ¡Se nota que le gusta lo que hace!'}
+];
+document.getElementById('rv').innerHTML=R.map(r=>`<article class="rv"><span class="stars">★★★★★</span><q>${r.t}</q><small>${r.n} · reseña en Google</small></article>`).join('');
+const M=a=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(a);
+const C=[
+ {n:'Centro Contigo',a:'C/ Arturo Barea 2, traseras, 06011 Badajoz',h:'Días y horario por confirmar'},
+ {n:'Eurokines',a:'C/ Manuel Alfaro 2, Badajoz',h:'Días y horario por confirmar'},
+ {n:'Clínica del Pie Pérez y Marcelo',a:'Avenida del Perú 25, Badajoz',h:'Días y horario por confirmar'}
+];
+document.getElementById('loc').innerHTML=C.map(c=>`<article class="loc"><h3>${c.n}</h3><p><b>Dirección:</b> ${c.a}</p><p><a href="${M(c.n+', '+c.a)}" rel="noopener">Cómo llegar</a></p></article>`).join('');
+document.getElementById('centro').innerHTML=C.map(c=>`<option>${c.n}</option>`).join('')+'<option>Me da igual</option>';
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();document.getElementById('ok').style.display='block';e.target.reset()});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
